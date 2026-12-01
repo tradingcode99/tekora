@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="lv">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Noteikumi un nosacījumi — Tekora</title>
+  <style>
+    *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+    :root {
+      --bg: #f5f0eb;
+      --text: #1a1a1a;
+      --muted: #6b6560;
+      --accent: #c45d3e;
+      --card-bg: #ffffff;
+      --border: #d9d4cf;
+      --input-bg: #faf8f6;
+      --font-body: 'DM Sans', sans-serif;
+      --font-heading: 'Playfair Display', serif;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: var(--font-body);
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:wght@600;700&display=swap');
+
+    h1 {
+      font-family: var(--font-heading);
+      font-weight: 700;
+      font-size: clamp(2rem, 5vw, 3.2rem);
+      line-height: 1.15;
+      letter-spacing: -0.02em;
+    }
+
+    h2 {
+      font-family: var(--font-heading);
+      font-weight: 600;
+      font-size: clamp(1.1rem, 2.5vw, 1.35rem);
+      margin-bottom: 0.75rem;
+      margin-top: 0.25rem;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 0 1.5rem;
+    }
+
+    .hero {
+      padding: 5rem 0 3rem;
+      text-align: center;
+    }
+
+    .hero p {
+      margin-top: 1rem;
+      color: var(--muted);
+      font-size: 1.05rem;
+      max-width: 500px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .lang-switch {
+      margin-top: 0.75rem;
+      font-size: 0.9rem;
+    }
+
+    .lang-switch a {
+      color: var(--muted);
+      text-decoration: none;
+      margin: 0 0.4rem;
+      transition: color 0.2s;
+    }
+
+    .lang-switch a:hover { color: var(--accent); }
+
+    .lang-switch a[aria-current="page"] {
+      color: var(--text);
+      font-weight: 600;
+    }
+
+    .divider {
+      width: 48px;
+      height: 3px;
+      background: var(--accent);
+      margin: 2rem auto;
+      border-radius: 2px;
+    }
+
+    .section {
+      padding: 0.5rem 0 2rem;
+    }
+
+    .terms-block {
+      background: var(--card-bg);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.75rem 2rem;
+      margin-bottom: 1rem;
+    }
+
+    .terms-block p {
+      color: var(--muted);
+      font-size: 0.95rem;
+      margin-bottom: 0.75rem;
+    }
+
+    .terms-block p:last-child {
+      margin-bottom: 0;
+    }
+
+    .terms-block ul {
+      list-style: disc;
+      padding-left: 1.25rem;
+      color: var(--muted);
+      font-size: 0.95rem;
+      margin-bottom: 0.75rem;
+    }
+
+    .terms-block ul li {
+      margin-bottom: 0.5rem;
+    }
+
+    .section-divider {
+      width: 100%;
+      height: 1px;
+      background: var(--border);
+      margin: 1rem 0;
+    }
+
+    .back-link {
+      display: inline-block;
+      margin-bottom: 1.5rem;
+      font-size: 0.9rem;
+      color: var(--muted);
+      text-decoration: none;
+      transition: color 0.2s;
+    }
+
+    .back-link:hover { color: var(--accent); }
+
+    .updated {
+      font-size: 0.8rem;
+      color: var(--muted);
+      text-align: center;
+      margin-top: -1rem;
+      margin-bottom: 0.5rem;
+    }
+
+    footer {
+      margin-top: auto;
+      text-align: center;
+      padding: 2rem 0;
+      font-size: 0.8rem;
+      color: var(--muted);
+      border-top: 1px solid var(--border);
+    }
+
+    @media (max-width: 480px) {
+      .hero { padding: 3rem 0 2rem; }
+      .terms-block { padding: 1.25rem; }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- ═══ HERO ═══ -->
+  <section class="hero">
+    <div class="container">
+      <h1>Tekora</h1>
+      <p>Noteikumi un nosacījumi</p>
+      <nav class="lang-switch">
+        <a href="https://tekora.dev/terms" hreflang="en">Eng</a>
+        <a href="https://tekora.dev/terms_lat" hreflang="lv" aria-current="page">Lat</a>
+      </nav>
+      <div class="divider"></div>
+    </div>
+  </section>
+
+  <!-- ═══ TERMS CONTENT ═══ -->
+  <section class="section">
+    <div class="container">
+
+      <a href="/" class="back-link">← Atpakaļ uz sākumlapu</a>
+      <p class="updated">Pēdējo reizi atjaunināts: 2026.02.19</p>
+
+      <!-- 1 -->
+      <div class="terms-block">
+        <h2>1. Ofertes priekšmets</h2>
+        <p>Šī publiskā oferte (turpmāk — „Oferte“) ir juridiski saistošs līgums starp <strong>Tekora</strong>, reģ. Nr. 40203722403, adrese: Eksporta iela 2, LV-1010, Rīga, Latvija (turpmāk — „Izpildītājs“), un jebkuru juridisku vai fizisku personu (turpmāk — „Klients“), kas akceptē šo Oferti.</p>
+      </div>
+
+      <!-- 2 -->
+      <div class="terms-block">
+        <h2>2. Akcepts</h2>
+        <p>Klients akceptē šo Oferti, veicot maksājumu saskaņā ar Izpildītāja izrakstīto rēķinu. Rēķina apmaksa nozīmē:</p>
+        <ul>
+          <li>Pilnīgu un neatsaucamu šo Noteikumu un nosacījumu akceptu.</li>
+          <li>Apstiprinājumu, ka rēķinā norādītie Pakalpojumi ir sniegti Klientam apmierinošā veidā un ir pieņemti pilnā apjomā.</li>
+        </ul>
+      </div>
+
+      <!-- 3 -->
+      <div class="terms-block">
+        <h2>3. Pakalpojumi un apjoms</h2>
+        <p>3.1. Izpildītājs sniedz programmatūras izstrādes pakalpojumus <strong>iknedēļas režīmā</strong>.</p>
+        <p>3.2. Pakalpojumi ietver: automatizētu finanšu datu apstrādes moduļu izstrādi un optimizāciju; tirdzniecības algoritmu izstrādi un ieviešanu; tīmekļa lietotņu izstrādi un uzturēšanu; serveru iestatīšanu un administrēšanu; API integrāciju un savienojamību ar trešo pušu pakalpojumiem; sistēmu uzturēšanu un tehnisko atbalstu.</p>
+        <p>3.3. Konkrētu uzdevumu prioritātes tiek noteiktas elektroniskās saziņas ceļā (e-pastā vai ziņapmaiņas lietotnēs). Nedēļas maksa ir noteikta <strong>1250 USD</strong> apmērā, ja vien rakstiski nav panākta cita vienošanās.</p>
+      </div>
+
+      <!-- 4 -->
+      <div class="terms-block">
+        <h2>4. Maksājuma noteikumi</h2>
+        <p>4.1. Izpildītājs izraksta rēķinus katru nedēļu pēc pakalpojumu sniegšanas perioda beigām.</p>
+        <p>4.2. Klients apmaksā rēķinu 3 darba dienu laikā no tā saņemšanas.</p>
+        <p>4.3. <strong>PVN piemērošana:</strong> PVN netiek piemērots. Izpildītājs nav reģistrēts PVN maksātājs saskaņā ar Latvijas Republikas Pievienotās vērtības nodokļa likumu.</p>
+        <p>4.4. Ja 5 darba dienu laikā pēc apmaksas netiek saņemti rakstiski iebildumi par Pakalpojumu kvalitāti vai apjomu, Pakalpojumi uzskatāmi par pilnībā pieņemtiem.</p>
+      </div>
+
+      <!-- 5 -->
+      <div class="terms-block">
+        <h2>5. Statuss un nodokļi</h2>
+        <p>5.1. Izpildītājs ir <strong>neatkarīgs darbuzņēmējs</strong>. Šī Oferte neveido darba tiesiskās attiecības, personālsabiedrību vai kopuzņēmumu.</p>
+        <p>5.2. Izpildītājam ir ekskluzīvas tiesības kontrolēt un noteikt Pakalpojumu sniegšanas līdzekļus, detaļas un metodes, un tam nav noteikts fiksēts darba laika grafiks.</p>
+        <p>5.3. Izpildītājs ir Latvijas nodokļu rezidents un ir vienīgais atbildīgais par visu nodokļu un sociālo iemaksu nomaksu savā jurisdikcijā.</p>
+        <p>5.4. Izpildītājs apliecina, ka tam nav „pastāvīgās pārstāvniecības“ (Permanent Establishment) ASV. Visi pakalpojumi tiek sniegti ārpus Amerikas Savienotajām Valstīm.</p>
+      </div>
+
+
+      <!-- 6 -->
+      <div class="terms-block">
+        <h2>6. Konfidencialitāte un līguma izbeigšana</h2>
+        <p>6.1. Jebkura no pusēm var jebkurā laikā izbeigt sadarbību, paziņojot par to otrai pusei pa e-pastu. Visi neapmaksātie rēķini par paveikto darbu ir jāapmaksā pilnā apmērā.</p>
+        <p>6.2. Abas puses apņemas saglabāt konfidencialitāti attiecībā uz visu ar īpašumtiesībām aizsargāto un komerciālo informāciju, kas atklāta saskaņā ar šo Oferti.</p>
+      </div>
+
+
+
+    </div>
+  </section>
+
+  <!-- ═══ FOOTER ═══ -->
+  <footer>
+    <div class="container">&copy; 2026 Tekora. Visas tiesības aizsargātas.</div>
+  </footer>
+
+</body>
+</html>
