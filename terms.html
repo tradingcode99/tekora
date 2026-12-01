@@ -70,6 +70,25 @@
       margin-right: auto;
     }
 
+    .lang-switch {
+      margin-top: 0.75rem;
+      font-size: 0.9rem;
+    }
+
+    .lang-switch a {
+      color: var(--muted);
+      text-decoration: none;
+      margin: 0 0.4rem;
+      transition: color 0.2s;
+    }
+
+    .lang-switch a:hover { color: var(--accent); }
+
+    .lang-switch a[aria-current="page"] {
+      color: var(--text);
+      font-weight: 600;
+    }
+
     .divider {
       width: 48px;
       height: 3px;
@@ -161,6 +180,10 @@
     <div class="container">
       <h1>Tekora</h1>
       <p>Terms &amp; Conditions</p>
+      <nav class="lang-switch">
+        <a href="https://tekora.dev/terms" hreflang="en" aria-current="page">Eng</a>
+        <a href="https://tekora.dev/terms_lat" hreflang="lv">Lat</a>
+      </nav>
       <div class="divider"></div>
     </div>
   </section>
